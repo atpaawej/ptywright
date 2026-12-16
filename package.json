@@ -1,5 +1,5 @@
 {
-  "name": "@atpaawej/ptywright",
+  "name": "@aawejpathan/ptywright",
   "version": "0.1.0",
   "description": "Playwright for PTYs — interactive virtual terminal runtime with visual PNG screenshots for AI agents and TUI tests.",
   "license": "MIT",
@@ -36,7 +36,7 @@
     "access": "public"
   },
   "bin": {
-    "ptywright": "./dist/cli/index.js"
+    "ptywright": "dist/cli/index.js"
   },
   "exports": {
     ".": {

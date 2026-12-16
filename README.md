@@ -21,13 +21,13 @@ Standard agent `bash` tools assume one-shot `command → EOF → stdout`. They b
 ### Global CLI & MCP server (npm)
 
 ```bash
-npm install -g @atpaawej/ptywright
+npm install -g @aawejpathan/ptywright
 ```
 
 Or run directly with `npx`:
 
 ```bash
-npx @atpaawej/ptywright --help
+npx @aawejpathan/ptywright --help
 ```
 
 ### From source
@@ -49,7 +49,7 @@ npm link
 ### OpenCode
 
 ```bash
-opencode mcp add ptywright --global -- npx -y @atpaawej/ptywright mcp
+opencode mcp add ptywright --global -- npx -y @aawejpathan/ptywright mcp
 ```
 
 Or if installed globally:
@@ -65,7 +65,7 @@ opencode mcp add ptywright --global -- ptywright mcp
   "mcpServers": {
     "ptywright": {
       "command": "npx",
-      "args": ["-y", "@atpaawej/ptywright", "mcp"]
+      "args": ["-y", "@aawejpathan/ptywright", "mcp"]
     }
   }
 }
@@ -116,7 +116,7 @@ ptywright daemon stop
 Use `Ptywright` in test suites (`in-process` mode) or connect to the shared `daemon`:
 
 ```ts
-import { Ptywright } from '@atpaawej/ptywright';
+import { Ptywright } from '@aawejpathan/ptywright';
 
 const pw = new Ptywright({ mode: 'in-process' });
 
